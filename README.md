@@ -21,6 +21,8 @@ Material UI
  – UI components (buttons, text fields, etc.)
 
 📂 Project Structure
+
+```
 Adobe-task/
 │── public/                # Static assets (served as-is)
 │── src/
@@ -36,6 +38,7 @@ Adobe-task/
 ├── package.json
 ├── vite.config.js
 └── README.md
+```
 
 👨‍💻 Author
 Developed by [Diksha Sisodia] as part of an internship program task.
